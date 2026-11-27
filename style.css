@@ -7051,7 +7051,7 @@ body:has(.hero--light) .header:not(.header--inner):not(.scrolled) .header__cta {
 @media (max-width: 768px) {
   .hero--light { min-height: 0; background: var(--paper); }
   .hero--light .hero__bg { position: relative; inset: auto; aspect-ratio: 4 / 5; margin-top: 72px; }
-  .hero--light .hero__bg img { object-position: 90% 50%; }
+  .hero--light .hero__bg img { object-position: 74% 50%; }
   .hero--light .hero__overlay { display: none; }
   .hero--light .hero__content { min-height: 0; justify-content: flex-start; padding: 36px 24px 56px; text-align: center; align-items: center; }
   .hero--light .hero__ctas { width: 100%; }
